@@ -13,6 +13,7 @@ public sealed partial class AppSettings : ObservableObject
 
     public static AppSettings Current { get; private set; } = new();
 
+    [ObservableProperty] private string _language = "auto";
     [ObservableProperty] private string _theme = "Dark";
     [ObservableProperty] private string _accent = "#4C8DFF";
     [ObservableProperty] private int _intervalMs = 1000;

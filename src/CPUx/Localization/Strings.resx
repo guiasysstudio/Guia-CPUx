@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+<resheader name="version"><value>2.0</value></resheader>
+<resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+<resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+<data name="L0" xml:space="preserve"><value>Application language</value></data>
+<data name="L1" xml:space="preserve"><value>Restart CPUx to apply the selected language.</value></data>
+<data name="L2" xml:space="preserve"><value>Appearance</value></data>
+<data name="L3" xml:space="preserve"><value>Settings</value></data>
+<data name="L4" xml:space="preserve"><value>Appearance, monitoring and behavior</value></data>
+<data name="L5" xml:space="preserve"><value>Theme</value></data>
+<data name="L6" xml:space="preserve"><value>Dark</value></data>
+<data name="L7" xml:space="preserve"><value>Light</value></data>
+<data name="L8" xml:space="preserve"><value>System</value></data>
+<data name="L9" xml:space="preserve"><value>Accent color</value></data>
+<data name="L10" xml:space="preserve"><value>Temperature unit</value></data>
+<data name="L11" xml:space="preserve"><value>Monitoring</value></data>
+<data name="L12" xml:space="preserve"><value>Alerts</value></data>
+<data name="L13" xml:space="preserve"><value>Behavior</value></data>
+<data name="L14" xml:space="preserve"><value>Reports</value></data>
+<data name="L15" xml:space="preserve"><value>About</value></data>
+</root>

@@ -29,6 +29,7 @@ public partial class App : Application
         Log.Write($"CPUx {typeof(App).Assembly.GetName().Version?.ToString(3)} starting (admin: {SystemInfoReader.IsAdmin()}, packaged: {PackagedApp.IsPackaged})");
 
         AppSettings.Load();
+        Localization.Initialize(AppSettings.Current.Language);
         // Software rendering keeps memory ~150 MB lower; the UI is light enough that CPU cost is about the same.
         if (!AppSettings.Current.HardwareRendering)
             System.Windows.Media.RenderOptions.ProcessRenderMode = System.Windows.Interop.RenderMode.SoftwareOnly;

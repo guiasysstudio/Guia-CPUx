@@ -25,7 +25,7 @@ public sealed partial class SettingsViewModel : PageViewModel
 {
     private const string RunKey = @"Software\Microsoft\Windows\CurrentVersion\Run";
 
-    public override string Title => "Settings";
+    public override string Title => Localization.Get("L3");
 
     public AppSettings S => AppSettings.Current;
     public IReadOnlyList<AccentOption> Accents { get; } = ThemeManager.Accents.Select(a => new AccentOption(a.Name, a.Hex)).ToList();
@@ -39,7 +39,7 @@ public sealed partial class SettingsViewModel : PageViewModel
 
     public SettingsViewModel()
     {
-        Subtitle = "Appearance, monitoring and behavior";
+        Subtitle = Localization.Get("L4");
         IsLoading = false;
         if (PackagedApp.IsPackaged)
         {
